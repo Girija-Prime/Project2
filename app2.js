@@ -1,4 +1,4 @@
 
-// alternative feature is form
+// alternative feature is link
 // alternative feature is button
 
